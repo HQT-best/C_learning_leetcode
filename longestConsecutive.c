@@ -13,7 +13,7 @@ int longestConsecutive(int* nums, int numsSize)
     if (numsSize == 0)
         return 0;
 
-    // 从小到大排序
+    // 从小到大排序 
     qsort(nums, numsSize, sizeof(int), cmp);
 
     int maxLen = 1;   // 最长长度，至少一个数
