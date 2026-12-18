@@ -6,10 +6,12 @@
             "command": "E:\\mingw64\\mingw64\\bin\\gcc.exe",
             "args": [
                 "-fdiagnostics-color=always",
+                "-fexec-charset=GBK",
                 "-g",
                 "${file}",
                 "-o",
-                "${fileDirname}\\${fileBasenameNoExtension}.exe"
+                "${fileDirname}\\${fileBasenameNoExtension}.exe",
+                "-lstdc++"
             ],
             "options": {
                 "cwd": "${fileDirname}"
